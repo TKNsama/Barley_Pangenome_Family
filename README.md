@@ -41,6 +41,7 @@
 sbatch 3.orthofinder.sbatch
 # 交互式 Python 脚本运行
 python 4.classify_panbarley.py
+```
 
 ### 作者信息
 
