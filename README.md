@@ -1,6 +1,6 @@
 # Pan-Barley Gene Family Evolutionary Analysis Workflow
 
-本仓库包含了一套完整的生物信息学流水线，用于在全麦（Pan-Barley）基因组数据集中鉴定特定基因家族（如 WRKY），并进行直系同源群（Orthogroups）鉴定、序列清洗、密码子比对以及分子进化压力分析（$Ka/Ks$, $Pi$, $Tajima's D$, $Fst$）。
+本仓库包含了一套完整的生物信息学流水线，用于在大麦（Pan-Barley）基因组数据集中鉴定特定基因家族（如 WRKY），并进行直系同源群（Orthogroups）鉴定、序列清洗、密码子比对以及分子进化压力分析（$Ka/Ks$, $Pi$, $Tajima's D$, $Fst$）。
 
 ## 📁 流程概览
 
@@ -28,6 +28,9 @@
 
 ## 🚀 快速开始
 
+### 数据库需求
+需要poaceae_database_ensembl数据库，已由 Kenan Tan 整理
+
 ### 依赖环境
 - **Software**: HMMER, SeqKit, OrthoFinder, MAFFT, PAL2NAL, KaKs_Calculator.
 - **Python Libraries**: `biopython`, `numpy`, `pandas`.
@@ -38,9 +41,6 @@
 sbatch 3.orthofinder.sbatch
 # 交互式 Python 脚本运行
 python 4.classify_panbarley.py
-
-### 结果查看
-
 
 ### 作者信息
 
