@@ -20,8 +20,8 @@ INPUT_DIR = '/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarl
 OUTPUT_FILE = 'fst_split_analysis.csv'
 
 # 定义分类标准
-REGION_TYPES = {'East_Asia', 'Europe', 'West_Asia'}
-DOMESTICATION_TYPES = {'Wild', 'Landrace', 'Cultivar', 'Others'}
+REGION_TYPES = {'East_Asia', 'Europe', 'West_Asia', 'Others'}
+DOMESTICATION_TYPES = {'Wild', 'Landrace', 'Cultivar'}
 
 def log_info(msg):
     """打印带时间戳的确认信息"""

@@ -20,8 +20,8 @@ INPUT_DIR = '/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarl
 OUTPUT_FILE = 'gene_evolution_stats_classified.csv'
 
 # 分类标准（用于识别文件名中的标签）
-REGION_TYPES = {'East_Asia', 'Europe', 'West_Asia'}
-DOMESTICATION_TYPES = {'Wild', 'Landrace', 'Cultivar', 'Others'}
+REGION_TYPES = {'East_Asia', 'Europe', 'West_Asia', 'Others'}
+DOMESTICATION_TYPES = {'Wild', 'Landrace', 'Cultivar'}
 
 def log_info(msg):
     print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] [INFO] {msg}")
