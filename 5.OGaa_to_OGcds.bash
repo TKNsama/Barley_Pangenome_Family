@@ -1,6 +1,10 @@
 #!/bin/bash
 
 module load seqkit
+
+# === Configuration ===
+BASE_DIR="${BASE_DIR:-/filer-5/agruppen/PBP/tan}"
+
 PEP_DIR="OG_aa"
 CDS_ALL="/filer-5/user/tan/pangenome_barley_cds/BPGv2_all_76_genotypes_coding_sequences.fasta"
 OUT_DIR="OG_cds"

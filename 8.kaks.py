@@ -6,8 +6,10 @@ from Bio import SeqIO
 import subprocess
 import tempfile
 
+BASE_DIR = os.environ.get("BASE_DIR", "/filer-5/agruppen/PBP/tan")
+
 # 1. 定义输入和输出路径
-input_dir = '/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/aligned/cds'
+input_dir = BASE_DIR + '/poaceae_database_ensemble/hmm/hmm_panbarley/aligned/cds'
 output_dir = 'kaks'  # 这里会在当前运行目录下创建一个名为 kaks 的文件夹
 
 # 2. 如果输出文件夹不存在，自动创建它

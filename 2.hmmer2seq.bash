@@ -9,12 +9,15 @@
 #SBATCH --output=extract_both_%j.out
 #SBATCH --error=extract_both_%j.err
 
+# === Configuration ===
+BASE_DIR="${BASE_DIR:-/filer-5/agruppen/PBP/tan}"
+
 module load seqkit
 
 # --- 路径配置 ---
-hmm_results="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/hmm_res/all.hmmer.domtblout"
-base_dir="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/db/panBarley"
-output_dir="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/hmmer_seq"
+hmm_results="$BASE_DIR/poaceae_database_ensemble/hmm/hmm_panbarley/hmm_res/all.hmmer.domtblout"
+base_dir="$BASE_DIR/poaceae_database_ensemble/db/panBarley"
+output_dir="$BASE_DIR/poaceae_database_ensemble/hmm/hmm_panbarley/hmmer_seq"
 
 mkdir -p "$output_dir"
 

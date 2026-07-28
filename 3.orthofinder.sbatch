@@ -10,7 +10,10 @@
 #SBATCH --output=job_%j.out                             # File to which standard out will be written
 #SBATCH --error=job_%j.err                              # File to which standard err will be written
 #SBATCH --mail-type=END                                 # Type of email notification- BEGIN,END,FAIL,ALL
-#SBATCH --mail-user=tan@ipk-gatersleben.de  # Email to which notifications will be sent 
+#SBATCH --mail-user=tan@ipk-gatersleben.de  # Email to which notifications will be sent
+
+# === Configuration ===
+BASE_DIR="${BASE_DIR:-/filer-5/agruppen/PBP/tan}"
 
 # 加载模块
 module load python/3.9.10
@@ -18,9 +21,9 @@ module load orthofinder
 
 # --- 路径配置 ---
 # 刚刚脚本生成的物种 fasta 根目录
-source_dir="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/hmmer_seq"
+source_dir="$BASE_DIR/poaceae_database_ensemble/hmm/hmm_panbarley/hmmer_seq"
 # OrthoFinder 的输入运行目录（用于存放软链接）
-run_dir="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder"
+run_dir="$BASE_DIR/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder"
 
 # 1. 准备输入文件夹
 echo "正在准备软链接到: $run_dir"

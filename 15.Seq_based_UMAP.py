@@ -10,9 +10,11 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from adjustText import adjust_text
 
+BASE_DIR = os.environ.get("BASE_DIR", "/filer-5/agruppen/PBP/tan")
+
 # ================= 1. 参数配置 =================
 # 原始 OG 序列文件夹路径
-OG_SEQ_DIR = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroup_Sequences"
+OG_SEQ_DIR = BASE_DIR + "/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroup_Sequences"
 # 临时和输出文件名
 REP_FASTA = "OG_representatives.fasta"
 BLAST_OUT = "og_vs_og_blast.tsv"

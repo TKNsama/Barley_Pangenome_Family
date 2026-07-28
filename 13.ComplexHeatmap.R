@@ -7,8 +7,10 @@ library(ComplexHeatmap)
 library(circlize)
 library(grid)
 
+BASE_DIR <- Sys.getenv("BASE_DIR", unset = "/filer-5/agruppen/PBP/tan")
+
 # ================= 1. 数据读取 =================
-file_path <- "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroups/Orthogroups.GeneCount.tsv"
+file_path <- file.path(BASE_DIR, "poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroups/Orthogroups.GeneCount.tsv")
 df_raw <- read.csv(file_path, sep="\t", row.names=1)
 
 # 1.1 剔除 Total 列

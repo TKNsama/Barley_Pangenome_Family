@@ -15,8 +15,10 @@ try:
 except ImportError:
     def tqdm(iterable, **kwargs): return iterable
 
+BASE_DIR = os.environ.get("BASE_DIR", "/filer-5/agruppen/PBP/tan")
+
 # ================= 配置路径 =================
-INPUT_DIR = '/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/aligned/cds'
+INPUT_DIR = BASE_DIR + '/poaceae_database_ensemble/hmm/hmm_panbarley/aligned/cds'
 OUTPUT_FILE = 'fst_split_analysis.csv'
 
 # 定义分类标准

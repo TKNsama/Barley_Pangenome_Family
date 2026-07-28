@@ -2,10 +2,12 @@ import os
 import glob
 from Bio import SeqIO
 
+BASE_DIR = os.environ.get("BASE_DIR", "/filer-5/agruppen/PBP/tan")
+
 # --- 配置部分 ---
-SAMPLE_INFO = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/sample_info.txt"  # 你的分类表格
-INPUT_DIR = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroup_Sequences"
-OUTPUT_DIR = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/OG_aa"     # 输出文件夹
+SAMPLE_INFO = BASE_DIR + "/poaceae_database_ensemble/hmm/sample_info.txt"  # 你的分类表格
+INPUT_DIR = BASE_DIR + "/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroup_Sequences"
+OUTPUT_DIR = BASE_DIR + "/poaceae_database_ensemble/hmm/hmm_panbarley/OG_aa"     # 输出文件夹
 
 # 创建输出目录
 if not os.path.exists(OUTPUT_DIR):

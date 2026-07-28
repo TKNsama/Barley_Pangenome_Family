@@ -13,13 +13,16 @@
 
 module load hmmer
 
+# === Configuration ===
+BASE_DIR="${BASE_DIR:-/filer-5/agruppen/PBP/tan}"
+
 # --- 配置路径 ---
 # 你的根目录
-base_dir="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/db/panBarley"
+base_dir="$BASE_DIR/poaceae_database_ensemble/db/panBarley"
 # WRKY 的 HMM 模型文件路径 (请确认该文件已下载)
-hmm_model="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/PF03106.hmm"
+hmm_model="$BASE_DIR/poaceae_database_ensemble/hmm/PF03106.hmm"
 # 结果存放的根目录
-output_root="/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/hmm_res"
+output_root="$BASE_DIR/poaceae_database_ensemble/hmm/hmm_panbarley/hmm_res"
 
 # 创建结果根目录
 mkdir -p "$output_root"

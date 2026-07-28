@@ -2,10 +2,13 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
+import os
+
+BASE_DIR = os.environ.get("BASE_DIR", "/filer-5/agruppen/PBP/tan")
 
 # 1. 路径设置 (请根据你的实际路径调整)
-og_path = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroups/Orthogroups.tsv"
-type_path = "/filer-5/agruppen/PBP/tan/poaceae_database_ensemble/db/panBarley/panBarley_MCScanX.all.gene_type"
+og_path = BASE_DIR + "/poaceae_database_ensemble/hmm/hmm_panbarley/orthofinder_panbarley/OrthoFinder/Results_May06/Orthogroups/Orthogroups.tsv"
+type_path = BASE_DIR + "/poaceae_database_ensemble/db/panBarley/panBarley_MCScanX.all.gene_type"
 
 print("正在加载数据...")
 df_type = pd.read_csv(type_path, sep='\t', names=['Gene', 'TypeName'])
